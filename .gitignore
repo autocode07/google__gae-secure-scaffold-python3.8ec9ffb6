@@ -1,0 +1,14 @@
+.DS_Store
+*.pyc
+.idea
+.pytest_cache
+env/
+.coverage
+htmlcov
+__pycache__/
+*.egg-info/
+.nox/
+/dist/
+.mypy_cache/
+.venv/
+/build/
