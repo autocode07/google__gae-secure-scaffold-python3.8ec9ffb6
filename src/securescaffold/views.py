@@ -30,10 +30,6 @@ def best_match(requested_langs: LanguageAccept, supported_langs: list) -> Option
         # Try again with just the language codes (no country/region codes).
         requested = []
 
-        for code, weight in requested_langs:
-            code = code.split("-")[0]
-            requested.append((code, weight))
-
         supported_shorted = [code.split("-")[0] for code in supported_langs]
         result = LanguageAccept(requested).best_match(supported_shorted)
 
