@@ -69,9 +69,9 @@ def lang_redirect():
 
     if locale is None:
         if supported_langs:
-            locale = supported_langs[0]
-        else:
             locale = DEFAULT_LANGS[0]
+        else:
+            locale = supported_langs[0]
 
     redirect_to = locales_redirect_to.format(locale=locale)
 
